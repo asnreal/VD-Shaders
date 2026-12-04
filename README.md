@@ -6,9 +6,19 @@ Brighter, clearer maps for the Roblox game Violence District. It draws the effec
 
 2 MB. Every version is on the [releases page](https://github.com/asnreal/VD-Shaders/releases).
 
-1. Run Setup. Windows may warn you because it isn't code-signed: click **More info**, then **Run anyway**.
-2. Start VD Shaders, then the game.
-3. Press **Home** in the game for the menu. **Ctrl+PageUp** and **Ctrl+PageDown** switch presets.
+## How to install
+
+1. Click **Download for Windows** above and open `VD-Shaders-Setup.exe`.
+2. If Windows warns you, click **More info**, then **Run anyway**. Setup isn't code-signed.
+3. Click **Install**, then **Open**.
+
+## How to use
+
+1. Start VD Shaders, then the game in windowed or borderless mode.
+2. Press **Home** in the game for the menu.
+3. Pick your map's preset with the arrows in the menu, or with **Ctrl+PageUp** and **Ctrl+PageDown**.
+
+To remove it, open Windows' **Settings > Apps > Installed apps** and uninstall **VD Shaders**.
 
 It has presets for Bay Harbor, Asylum, Ashwood Farm and Village, and one for every other map. Some tournaments don't allow visual filters, so check the rules first.
 
