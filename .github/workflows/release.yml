@@ -1,0 +1,15 @@
+# Publishes a release with Setup attached when a version is tagged, such as v1.0.0.
+name: Release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/VD-Shaders-Setup.exe --title "VD Shaders ${GITHUB_REF_NAME#v}" --notes-file RELEASE.md

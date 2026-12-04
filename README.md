@@ -2,7 +2,9 @@
 
 Brighter, clearer maps for the Roblox game Violence District. It draws the effects in a window over the game and doesn't change the game itself.
 
-**[Download Setup](https://github.com/asnreal/VD-Shaders/raw/main/dist/VD-Shaders-Setup.exe)** (Windows, 2 MB)
+## [Download for Windows](https://github.com/asnreal/VD-Shaders/releases/latest/download/VD-Shaders-Setup.exe)
+
+2 MB. Every version is on the [releases page](https://github.com/asnreal/VD-Shaders/releases).
 
 1. Run Setup. Windows may warn you because it isn't code-signed: click **More info**, then **Run anyway**.
 2. Start VD Shaders, then the game.
