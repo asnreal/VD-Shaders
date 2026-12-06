@@ -15,7 +15,7 @@ $dist = "$root\dist"
 if (Test-Path $stage) { Remove-Item -LiteralPath $stage -Recurse -Force }
 New-Item -ItemType Directory -Force $stage, $dist | Out-Null
 Copy-Item "$root\package\*" $stage -Recurse
-Copy-Item "$root\build\Release\VD Shaders.exe", "$root\LICENSE", "$root\CREDITS.txt" $stage
+Copy-Item "$root\build\Release\VD Shaders.exe", "$root\LICENSE", "$root\LICENSE-Unishade.txt", "$root\CREDITS.txt" $stage
 
 $common = '/nologo', '/target:winexe', '/optimize', "/win32icon:$root\assets\Unishade.ico", '/r:System.IO.Compression.dll', '/r:System.IO.Compression.FileSystem.dll', '/r:System.Windows.Forms.dll', '/r:System.Drawing.dll'
 & $csc $common "/out:$stage\Uninstall.exe" "$root\setup\Setup.cs"
