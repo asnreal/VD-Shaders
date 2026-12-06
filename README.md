@@ -24,6 +24,8 @@ It has presets for Bay Harbor, Asylum, Ashwood Farm and Village, and one for eve
 
 For map callouts, see [ImageOverlay](https://github.com/asnreal/ImageOverlay).
 
+To time 1v1 chases, see [VD 1v1 Timer](https://github.com/asnreal/VD-1v1-Timer).
+
 ## Building
 
 `build.ps1` builds the app and Setup. It needs Visual Studio 2022 Build Tools with C++, and CMake.
