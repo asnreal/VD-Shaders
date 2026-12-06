@@ -34,6 +34,8 @@ For VD Shaders, callouts that switch to the map by themselves and the 1v1 timer 
 
 ## Credits
 
+Made by **asnreal**.
+
 This is a small, modified version of [Unishade](https://github.com/OMouta/Unishade) by OMouta, under the [MIT license](LICENSE-Unishade.txt), which still applies to those parts. It isn't made or supported by the Unishade project. The effects are by their own authors, listed in [package/licenses](package/licenses/README.txt).
 
 ## License

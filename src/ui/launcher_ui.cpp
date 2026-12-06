@@ -1746,6 +1746,8 @@ float SettingsBody(const Model& model, Host& host, ImVec2 min, float width)
         Note(flow, "VD Shaders " + model.version, kInk);
         if (!model.update.empty())
             Note(flow, "VD Shaders " + model.update + " is available.");
+        Note(flow, "Made by asnreal.", kInk);
+        Note(flow, "Based on Unishade by OMouta. The effects are by their own authors. Credits lists everyone.");
         Links(flow, model, host);
         break;
     }
