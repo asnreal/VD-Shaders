@@ -17,11 +17,10 @@
   <img src="https://img.shields.io/badge/platform-Windows-a8121f" alt="Windows"/>
 </p>
 
-<h3 align="center">
-  <a href="https://github.com/asnreal/VD-Shaders/releases/latest/download/VD-Shaders-Setup.exe">⬇ Download for Windows</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/asnreal/VD-Shaders/releases">All versions</a>
-</h3>
+<p align="center">
+  <a href="https://github.com/asnreal/VD-Shaders/releases/latest/download/VD-Shaders-Setup.exe"><img src="https://img.shields.io/badge/Download_for_Windows-a8121f?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows" height="44"/></a>
+  <br/><sub><a href="https://github.com/asnreal/VD-Shaders/releases">All versions</a></sub>
+</p>
 
 It draws the effects in a window over the game and doesn't change the game itself.
 
