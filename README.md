@@ -1,6 +1,10 @@
 # VD Shaders
 
 Brighter, clearer maps for the Roblox game Violence District. It draws the effects in a window over the game and doesn't change the game itself.
+version"/></a>
+  <a href="https://github.com/asnreal/VD-shaders/releases"><img src="https://img.shields.io/github/downloads/asnreal/VD-shaders/total?color=a8121f" alt="Downloads"/></a>
+  <img src="https://img.shields.io/badge/platform-Windows-a8121f" alt="Windows"/>
+</p>
 
 ## [Download for Windows](https://github.com/asnreal/VD-Shaders/releases/latest/download/VD-Shaders-Setup.exe)
 
