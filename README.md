@@ -1,20 +1,58 @@
-# VD Shaders
+> [!IMPORTANT]
+> **IF YOU WANT THE FULL MAINTAINED EXPERIENCE OF VD SHADERS, GO TO [VD SUITE](https://github.com/asnreal/VD-Suite)**
 
-Brighter, clearer maps for the Roblox game Violence District. It draws the effects in a window over the game and doesn't change the game itself.
-version"/></a>
-  <a href="https://github.com/asnreal/VD-shaders/releases"><img src="https://img.shields.io/github/downloads/asnreal/VD-shaders/total?color=a8121f" alt="Downloads"/></a>
+<p align="center">
+  <img src="assets/Unishade.png" width="104" alt="VD Shaders' icon"/>
+</p>
+
+<h1 align="center">VD Shaders</h1>
+
+<p align="center">
+  Brighter, clearer maps for the Roblox game <b>Violence District</b>.
+</p>
+
+<p align="center">
+  <a href="https://github.com/asnreal/VD-Shaders/releases/latest"><img src="https://img.shields.io/github/v/release/asnreal/VD-Shaders?label=version&color=a8121f" alt="Latest version"/></a>
+  <a href="https://github.com/asnreal/VD-Shaders/releases"><img src="https://img.shields.io/github/downloads/asnreal/VD-Shaders/total?color=a8121f" alt="Downloads"/></a>
   <img src="https://img.shields.io/badge/platform-Windows-a8121f" alt="Windows"/>
 </p>
 
-## [Download for Windows](https://github.com/asnreal/VD-Shaders/releases/latest/download/VD-Shaders-Setup.exe)
+<h3 align="center">
+  <a href="https://github.com/asnreal/VD-Shaders/releases/latest/download/VD-Shaders-Setup.exe">⬇ Download for Windows</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/asnreal/VD-Shaders/releases">All versions</a>
+</h3>
 
-2 MB. Every version is on the [releases page](https://github.com/asnreal/VD-Shaders/releases).
+It draws the effects in a window over the game and doesn't change the game itself.
+
+## Before and after
+
+<table>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/asnreal/VD-Suite/main/docs/effects-off.jpg" alt="The Bay Harbor without effects"/></td>
+    <td><img src="https://raw.githubusercontent.com/asnreal/VD-Suite/main/docs/effects-on.jpg" alt="The Bay Harbor with effects"/></td>
+  </tr>
+  <tr>
+    <td align="center">Effects off</td>
+    <td align="center">Effects on</td>
+  </tr>
+</table>
+
+## What's in it
+
+| | |
+|---|---|
+| 🎨 **Presets** | One for each of Bay Harbor, Asylum, Ashwood Farm and Village, and one for every other map. |
+| 🌫️ **Effects** | DeHaze, LiftGammaGain, Local Contrast, Vibrance, Colourfulness, sharpening, Deband, SMAA and Selective Color. |
+| 🪶 **Light** | Only the effects it uses, with no add-ons, downloads or Discord status. |
 
 ## How to install
 
-1. Click **Download for Windows** above and open `VD-Shaders-Setup.exe`.
+1. Click **[Download for Windows](https://github.com/asnreal/VD-Shaders/releases/latest/download/VD-Shaders-Setup.exe)** and open `VD-Shaders-Setup.exe`.
 2. If Windows warns you, click **More info**, then **Run anyway**. Setup isn't code-signed.
 3. Click **Install**, then **Open**.
+
+To remove it, open Windows' **Settings > Apps > Installed apps** and uninstall **VD Shaders**.
 
 ## How to use
 
@@ -22,25 +60,25 @@ version"/></a>
 2. Press **Home** in the game for the menu.
 3. Pick your map's preset with the arrows in the menu, or with **Ctrl+PageUp** and **Ctrl+PageDown**.
 
-To remove it, open Windows' **Settings > Apps > Installed apps** and uninstall **VD Shaders**.
+Tournaments can have rules of their own, so check them before you compete.
 
-It has presets for Bay Harbor, Asylum, Ashwood Farm and Village, and one for every other map. Some tournaments don't allow visual filters, so check the rules first.
+## The other apps
 
-For map callouts, see [ImageOverlay](https://github.com/asnreal/ImageOverlay).
-
-To time 1v1 chases, see [VD 1v1 Timer](https://github.com/asnreal/VD-1v1-Timer).
-
-For VD Shaders, callouts that switch to the map by themselves and the 1v1 timer in one app, get [VD Suite](https://github.com/asnreal/VD-Suite).
-
-## Building
-
-`build.ps1` builds the app and Setup. It needs Visual Studio 2022 Build Tools with C++, and CMake.
+| App | What it is |
+|---|---|
+| [VD Suite](https://github.com/asnreal/VD-Suite) | VD Shaders, callouts that switch to the map by themselves and the 1v1 timer, in one app |
+| [ImageOverlay](https://github.com/asnreal/ImageOverlay) | Just the callouts |
+| [VD 1v1 Timer](https://github.com/asnreal/VD-1v1-Timer) | Just the timer |
 
 ## Credits
 
 Made by **asnreal**.
 
 This is a small, modified version of [Unishade](https://github.com/OMouta/Unishade) by OMouta, under the [MIT license](LICENSE-Unishade.txt), which still applies to those parts. It isn't made or supported by the Unishade project. The effects are by their own authors, listed in [package/licenses](package/licenses/README.txt).
+
+## Building
+
+`build.ps1` builds the app and Setup. It needs Visual Studio 2022 Build Tools with C++, and CMake.
 
 ## License
 
